@@ -1,0 +1,101 @@
+unit_number,time_in_cycles,RUL,predicted_RUL,health_status,health_priority,anomaly_label,anomaly_score,maintenance_interpretation
+1,125,67,67,Watch,2,Normal,0.1005,Unit 1 is in WATCH condition with an estimated RUL of 67 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+3,116,63,63,Watch,2,Normal,0.1159,Unit 3 is in WATCH condition with an estimated RUL of 63 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+4,123,66,66,Watch,2,Normal,0.1272,Unit 4 is in WATCH condition with an estimated RUL of 66 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+6,122,66,66,Watch,2,Normal,0.1013,Unit 6 is in WATCH condition with an estimated RUL of 66 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+8,98,52,52,Watch,2,Normal,0.1045,Unit 8 is in WATCH condition with an estimated RUL of 52 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+12,110,60,60,Watch,2,Normal,0.0656,Unit 12 is in WATCH condition with an estimated RUL of 60 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+10,144,78,78,Watch,2,Normal,0.107,Unit 10 is in WATCH condition with an estimated RUL of 78 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+9,131,70,70,Watch,2,Normal,0.0683,Unit 9 is in WATCH condition with an estimated RUL of 70 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+15,135,72,72,Watch,2,Normal,0.0824,Unit 15 is in WATCH condition with an estimated RUL of 72 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+14,117,63,63,Watch,2,Normal,0.0997,Unit 14 is in WATCH condition with an estimated RUL of 63 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+16,136,73,73,Watch,2,Normal,0.0845,Unit 16 is in WATCH condition with an estimated RUL of 73 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+13,106,57,57,Watch,2,Normal,0.1027,Unit 13 is in WATCH condition with an estimated RUL of 57 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+21,127,68,68,Watch,2,Normal,0.0884,Unit 21 is in WATCH condition with an estimated RUL of 68 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+22,131,71,71,Watch,2,Normal,0.0455,Unit 22 is in WATCH condition with an estimated RUL of 71 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+19,103,55,55,Watch,2,Normal,0.1104,Unit 19 is in WATCH condition with an estimated RUL of 55 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+18,127,68,68,Watch,2,Normal,0.0738,Unit 18 is in WATCH condition with an estimated RUL of 68 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+32,124,67,67,Watch,2,Normal,0.1068,Unit 32 is in WATCH condition with an estimated RUL of 67 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+30,126,68,68,Watch,2,Normal,0.11,Unit 30 is in WATCH condition with an estimated RUL of 68 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+28,107,58,58,Watch,2,Normal,0.0951,Unit 28 is in WATCH condition with an estimated RUL of 58 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+29,106,57,57,Watch,2,Normal,0.0939,Unit 29 is in WATCH condition with an estimated RUL of 57 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+23,109,59,59,Watch,2,Normal,0.0766,Unit 23 is in WATCH condition with an estimated RUL of 59 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+24,96,51,51,Watch,2,Normal,0.1277,Unit 24 is in WATCH condition with an estimated RUL of 51 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+27,101,55,55,Watch,2,Normal,0.1144,Unit 27 is in WATCH condition with an estimated RUL of 55 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+26,129,70,70,Watch,2,Normal,0.0926,Unit 26 is in WATCH condition with an estimated RUL of 70 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+40,122,66,66,Watch,2,Normal,0.0958,Unit 40 is in WATCH condition with an estimated RUL of 66 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+39,83,45,45,Watch,2,Normal,0.1114,Unit 39 is in WATCH condition with an estimated RUL of 45 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+38,126,68,68,Watch,2,Normal,0.1143,Unit 38 is in WATCH condition with an estimated RUL of 68 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+37,110,60,60,Watch,2,Normal,0.0921,Unit 37 is in WATCH condition with an estimated RUL of 60 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+36,103,55,55,Watch,2,Normal,0.1076,Unit 36 is in WATCH condition with an estimated RUL of 55 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+35,118,63,63,Watch,2,Normal,0.1188,Unit 35 is in WATCH condition with an estimated RUL of 63 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+34,127,68,68,Watch,2,Normal,0.0761,Unit 34 is in WATCH condition with an estimated RUL of 68 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+33,130,70,70,Watch,2,Normal,0.0918,Unit 33 is in WATCH condition with an estimated RUL of 70 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+63,113,61,61,Watch,2,Normal,0.1116,Unit 63 is in WATCH condition with an estimated RUL of 61 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+62,117,63,63,Watch,2,Normal,0.0877,Unit 62 is in WATCH condition with an estimated RUL of 63 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+51,138,75,75,Watch,2,Normal,0.0846,Unit 51 is in WATCH condition with an estimated RUL of 75 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+52,138,75,75,Watch,2,Normal,0.103,Unit 52 is in WATCH condition with an estimated RUL of 75 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+53,127,68,68,Watch,2,Normal,0.1134,Unit 53 is in WATCH condition with an estimated RUL of 68 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+55,125,68,68,Watch,2,Normal,0.1006,Unit 55 is in WATCH condition with an estimated RUL of 68 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+58,96,51,51,Watch,2,Normal,0.119,Unit 58 is in WATCH condition with an estimated RUL of 51 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+57,89,48,48,Watch,2,Normal,0.1006,Unit 57 is in WATCH condition with an estimated RUL of 48 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+41,140,76,76,Watch,2,Normal,0.0894,Unit 41 is in WATCH condition with an estimated RUL of 76 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+42,127,69,69,Watch,2,Normal,0.1152,Unit 42 is in WATCH condition with an estimated RUL of 69 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+43,135,72,72,Watch,2,Normal,0.1335,Unit 43 is in WATCH condition with an estimated RUL of 72 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+44,125,67,67,Watch,2,Normal,0.1308,Unit 44 is in WATCH condition with an estimated RUL of 67 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+45,103,55,55,Watch,2,Normal,0.0571,Unit 45 is in WATCH condition with an estimated RUL of 55 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+47,139,75,75,Watch,2,Normal,0.1061,Unit 47 is in WATCH condition with an estimated RUL of 75 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+50,129,69,69,Watch,2,Normal,0.111,Unit 50 is in WATCH condition with an estimated RUL of 69 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+49,140,75,75,Watch,2,Normal,0.0763,Unit 49 is in WATCH condition with an estimated RUL of 75 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+60,112,60,60,Watch,2,Normal,0.1254,Unit 60 is in WATCH condition with an estimated RUL of 60 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+61,120,65,65,Watch,2,Normal,0.1264,Unit 61 is in WATCH condition with an estimated RUL of 65 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+87,116,62,62,Watch,2,Normal,0.0942,Unit 87 is in WATCH condition with an estimated RUL of 62 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+80,120,65,65,Watch,2,Normal,0.0831,Unit 80 is in WATCH condition with an estimated RUL of 65 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+76,136,74,74,Watch,2,Normal,0.0923,Unit 76 is in WATCH condition with an estimated RUL of 74 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+75,149,80,80,Watch,2,Normal,0.0862,Unit 75 is in WATCH condition with an estimated RUL of 80 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+79,129,70,70,Watch,2,Normal,0.1397,Unit 79 is in WATCH condition with an estimated RUL of 70 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+77,100,54,54,Watch,2,Normal,0.0777,Unit 77 is in WATCH condition with an estimated RUL of 54 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+73,138,75,75,Watch,2,Normal,0.0762,Unit 73 is in WATCH condition with an estimated RUL of 75 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+74,108,58,58,Watch,2,Normal,0.1302,Unit 74 is in WATCH condition with an estimated RUL of 58 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+71,135,73,73,Watch,2,Normal,0.1017,Unit 71 is in WATCH condition with an estimated RUL of 73 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+72,138,75,75,Watch,2,Normal,0.1153,Unit 72 is in WATCH condition with an estimated RUL of 75 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+70,89,48,48,Watch,2,Normal,0.1021,Unit 70 is in WATCH condition with an estimated RUL of 48 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+68,129,70,70,Watch,2,Normal,0.0989,Unit 68 is in WATCH condition with an estimated RUL of 70 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+66,131,71,71,Watch,2,Normal,0.0841,Unit 66 is in WATCH condition with an estimated RUL of 71 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+65,99,54,54,Watch,2,Normal,0.0533,Unit 65 is in WATCH condition with an estimated RUL of 54 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+93,101,54,54,Watch,2,Normal,0.1237,Unit 93 is in WATCH condition with an estimated RUL of 54 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+91,88,47,47,Watch,2,Normal,0.0723,Unit 91 is in WATCH condition with an estimated RUL of 47 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+90,100,54,54,Watch,2,Normal,0.0897,Unit 90 is in WATCH condition with an estimated RUL of 54 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+85,122,66,66,Watch,2,Normal,0.1333,Unit 85 is in WATCH condition with an estimated RUL of 66 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+89,141,76,76,Watch,2,Normal,0.1049,Unit 89 is in WATCH condition with an estimated RUL of 76 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+99,120,65,65,Watch,2,Normal,0.1248,Unit 99 is in WATCH condition with an estimated RUL of 65 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+98,101,55,55,Watch,2,Normal,0.0997,Unit 98 is in WATCH condition with an estimated RUL of 55 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+97,131,71,71,Watch,2,Normal,0.1004,Unit 97 is in WATCH condition with an estimated RUL of 71 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+100,130,70,70,Watch,2,Normal,0.1257,Unit 100 is in WATCH condition with an estimated RUL of 70 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+82,139,75,75,Watch,2,Normal,0.102,Unit 82 is in WATCH condition with an estimated RUL of 75 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+88,138,75,75,Watch,2,Normal,0.1167,Unit 88 is in WATCH condition with an estimated RUL of 75 cycles. Continue monitoring sensor trends and plan inspection if degradation accelerates.
+2,187,100,100,Normal,3,Normal,0.1065,Unit 2 is in NORMAL condition with an estimated RUL of 100 cycles. Continue routine monitoring per the standard maintenance schedule.
+17,179,97,97,Normal,3,Normal,0.0861,Unit 17 is in NORMAL condition with an estimated RUL of 97 cycles. Continue routine monitoring per the standard maintenance schedule.
+20,152,82,82,Normal,3,Normal,0.1053,Unit 20 is in NORMAL condition with an estimated RUL of 82 cycles. Continue routine monitoring per the standard maintenance schedule.
+5,175,94,94,Normal,3,Normal,0.1053,Unit 5 is in NORMAL condition with an estimated RUL of 94 cycles. Continue routine monitoring per the standard maintenance schedule.
+7,168,91,91,Normal,3,Normal,0.1154,Unit 7 is in NORMAL condition with an estimated RUL of 91 cycles. Continue routine monitoring per the standard maintenance schedule.
+64,184,99,99,Normal,3,Normal,0.1158,Unit 64 is in NORMAL condition with an estimated RUL of 99 cycles. Continue routine monitoring per the standard maintenance schedule.
+59,150,81,81,Normal,3,Normal,0.0663,Unit 59 is in NORMAL condition with an estimated RUL of 81 cycles. Continue routine monitoring per the standard maintenance schedule.
+54,167,90,90,Normal,3,Normal,0.0938,Unit 54 is in NORMAL condition with an estimated RUL of 90 cycles. Continue routine monitoring per the standard maintenance schedule.
+56,179,96,96,Normal,3,Normal,0.1214,Unit 56 is in NORMAL condition with an estimated RUL of 96 cycles. Continue routine monitoring per the standard maintenance schedule.
+46,166,90,90,Normal,3,Normal,0.1325,Unit 46 is in NORMAL condition with an estimated RUL of 90 cycles. Continue routine monitoring per the standard maintenance schedule.
+48,150,81,81,Normal,3,Normal,0.0916,Unit 48 is in NORMAL condition with an estimated RUL of 81 cycles. Continue routine monitoring per the standard maintenance schedule.
+25,149,81,81,Normal,3,Normal,0.0971,Unit 25 is in NORMAL condition with an estimated RUL of 81 cycles. Continue routine monitoring per the standard maintenance schedule.
+31,152,82,82,Normal,3,Normal,0.1093,Unit 31 is in NORMAL condition with an estimated RUL of 82 cycles. Continue routine monitoring per the standard maintenance schedule.
+11,156,84,84,Normal,3,Normal,0.0891,Unit 11 is in NORMAL condition with an estimated RUL of 84 cycles. Continue routine monitoring per the standard maintenance schedule.
+81,156,84,84,Normal,3,Normal,0.094,Unit 81 is in NORMAL condition with an estimated RUL of 84 cycles. Continue routine monitoring per the standard maintenance schedule.
+83,190,103,103,Normal,3,Normal,0.1057,Unit 83 is in NORMAL condition with an estimated RUL of 103 cycles. Continue routine monitoring per the standard maintenance schedule.
+84,174,93,93,Normal,3,Normal,0.1051,Unit 84 is in NORMAL condition with an estimated RUL of 93 cycles. Continue routine monitoring per the standard maintenance schedule.
+86,181,97,97,Normal,3,Normal,0.0955,Unit 86 is in NORMAL condition with an estimated RUL of 97 cycles. Continue routine monitoring per the standard maintenance schedule.
+78,150,81,81,Normal,3,Normal,0.1062,Unit 78 is in NORMAL condition with an estimated RUL of 81 cycles. Continue routine monitoring per the standard maintenance schedule.
+67,203,110,110,Normal,3,Normal,0.1052,Unit 67 is in NORMAL condition with an estimated RUL of 110 cycles. Continue routine monitoring per the standard maintenance schedule.
+69,235,125,125,Normal,3,Normal,0.0965,Unit 69 is in NORMAL condition with an estimated RUL of 125 cycles. Continue routine monitoring per the standard maintenance schedule.
+96,218,118,118,Normal,3,Normal,0.0995,Unit 96 is in NORMAL condition with an estimated RUL of 118 cycles. Continue routine monitoring per the standard maintenance schedule.
+95,184,99,99,Normal,3,Normal,0.1112,Unit 95 is in NORMAL condition with an estimated RUL of 99 cycles. Continue routine monitoring per the standard maintenance schedule.
+94,168,90,90,Normal,3,Normal,0.1331,Unit 94 is in NORMAL condition with an estimated RUL of 90 cycles. Continue routine monitoring per the standard maintenance schedule.
+92,222,119,119,Normal,3,Normal,0.1073,Unit 92 is in NORMAL condition with an estimated RUL of 119 cycles. Continue routine monitoring per the standard maintenance schedule.

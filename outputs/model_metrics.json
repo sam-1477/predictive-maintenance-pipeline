@@ -1,0 +1,15 @@
+{
+  "test_metrics": {
+    "mae": 7.685,
+    "rmse": 11.51,
+    "r2": 0.9243,
+    "n_samples": 3818
+  },
+  "train_metrics": {
+    "mae": 4.423,
+    "rmse": 6.735,
+    "r2": 0.9738,
+    "n_samples": 16813
+  },
+  "interpretation": "On 3,818 test samples, the model achieves an R² of 0.924, indicating strong predictive performance. The average prediction error (MAE) is 7.7 cycles, meaning RUL estimates are typically within +/-8 cycles of the true value. The RMSE of 11.5 cycles penalises larger errors more heavily. For this portfolio demonstration, the model provides a simple early-warning signal for comparing units."
+}
