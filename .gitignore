@@ -53,7 +53,7 @@ outputs/*
 !outputs/asset_health_summary.csv
 !outputs/rul_predictions.csv
 !outputs/model_metrics.json
-!outputs/anomaly_results.csv
+
 
 # Environment
 .env
